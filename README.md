@@ -1,9 +1,9 @@
-# CadenaLGU — eGovChain Edition
+# CadenaLGU
 
 A localized government procurement and fund release platform designed to bring transparency and cryptographic integrity to Local Government Units (LGUs).
 
 The system provides fully digital workflows for:
-- **Procurement Planning** with multi-sig budget approval
+- **Procurement Planning** with multi-signature budget approval
 - **Public Bidding** with cryptographic vendor submissions
 - **Contract Execution** and performance bond management
 - **Phased Fund Releases** across an 8-step disbursement pipeline with signatory key verification
@@ -46,7 +46,7 @@ All critical actions are recorded in an immutable PostgreSQL-backed ledger. Ledg
 ```bash
 # 1. Clone the repository
 git clone <your-repo-url>
-cd egovchain-lgu
+cd cadenachain-lgu
 
 # 2. Install dependencies
 npm install

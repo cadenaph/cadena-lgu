@@ -1,5 +1,8 @@
 # CadenaLGU
 
+
+> ⚠️ **Proof of Concept** — This is a demonstration project illustrating how proper, transparent, and accountable public budgeting and procurement should work in Local Government Units. It is not yet intended for production use.
+
 A localized government procurement and fund release platform designed to bring transparency and cryptographic integrity to Local Government Units (LGUs).
 
 The system provides fully digital workflows for:
